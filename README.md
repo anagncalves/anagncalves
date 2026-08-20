@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Graduanda em Sistemas de Informação na UFES. <br>Atualmente focada na faculdade e em desenvolver minhas habilidades por conta própria!</p>
+<p align="left">Graduanda em Sistemas de Informação na UFES.</p>
 
 ###
 
